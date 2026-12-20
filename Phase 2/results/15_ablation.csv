@@ -1,0 +1,13 @@
+Model,Variant,Accuracy,F1
+RBF,Full tuned model,0.91955,0.9193904897175895
+RBF,No relevance weighting (gamma = 0),0.81405,0.8096674685614077
+RBF,No seasonal encoding,0.89695,0.8968469618783613
+RBF,No encoding (raw IDs),0.59675,0.5924208947218493
+RBF,Default hyper-parameters,0.75355,0.738671868948991
+RBF,Defaults + relevance weighting only,0.91855,0.9182996624746437
+LVQ,Full tuned model,0.9122,0.9126078073764421
+LVQ,No relevance weighting (gamma = 0),0.66415,0.5412681543813131
+LVQ,No seasonal encoding,0.89785,0.8977714220524257
+LVQ,No encoding (raw IDs),0.5304,0.47820232178352473
+LVQ,Default hyper-parameters,0.7557,0.7613778025646484
+LVQ,Defaults + relevance weighting only,0.91525,0.9150341922425044

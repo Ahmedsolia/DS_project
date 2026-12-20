@@ -1,0 +1,91 @@
+Model,Noise,Seed,Accuracy
+RBF tuned,0.0,0,0.90285
+LVQ tuned,0.0,0,0.90085
+MLP tuned,0.0,0,0.90245
+ANFIS,0.0,0,0.9032
+LightGBM,0.0,0,0.9128
+Store-dept lookup,0.0,0,0.8957
+RBF tuned,0.1,0,0.8872
+LVQ tuned,0.1,0,0.8831
+MLP tuned,0.1,0,0.8843
+ANFIS,0.1,0,0.88635
+LightGBM,0.1,0,0.8896
+Store-dept lookup,0.1,0,0.89225
+RBF tuned,0.2,0,0.8602
+LVQ tuned,0.2,0,0.8621
+MLP tuned,0.2,0,0.854
+ANFIS,0.2,0,0.864
+LightGBM,0.2,0,0.85615
+Store-dept lookup,0.2,0,0.87775
+RBF tuned,0.3,0,0.8359
+LVQ tuned,0.3,0,0.837
+MLP tuned,0.3,0,0.82665
+ANFIS,0.3,0,0.8358
+LightGBM,0.3,0,0.80715
+Store-dept lookup,0.3,0,0.8489
+RBF tuned,0.4,0,0.7954
+LVQ tuned,0.4,0,0.7948
+MLP tuned,0.4,0,0.78775
+ANFIS,0.4,0,0.7473
+LightGBM,0.4,0,0.72245
+Store-dept lookup,0.4,0,0.77335
+RBF tuned,0.0,1,0.9049
+LVQ tuned,0.0,1,0.9039
+MLP tuned,0.0,1,0.9071
+ANFIS,0.0,1,0.90485
+LightGBM,0.0,1,0.91375
+Store-dept lookup,0.0,1,0.89945
+RBF tuned,0.1,1,0.88695
+LVQ tuned,0.1,1,0.882
+MLP tuned,0.1,1,0.88445
+ANFIS,0.1,1,0.88925
+LightGBM,0.1,1,0.8886
+Store-dept lookup,0.1,1,0.8952
+RBF tuned,0.2,1,0.8632
+LVQ tuned,0.2,1,0.8652
+MLP tuned,0.2,1,0.8606
+ANFIS,0.2,1,0.86775
+LightGBM,0.2,1,0.85915
+Store-dept lookup,0.2,1,0.8835
+RBF tuned,0.3,1,0.83745
+LVQ tuned,0.3,1,0.83995
+MLP tuned,0.3,1,0.8281
+ANFIS,0.3,1,0.83785
+LightGBM,0.3,1,0.81185
+Store-dept lookup,0.3,1,0.85585
+RBF tuned,0.4,1,0.80135
+LVQ tuned,0.4,1,0.78705
+MLP tuned,0.4,1,0.783
+ANFIS,0.4,1,0.79555
+LightGBM,0.4,1,0.71225
+Store-dept lookup,0.4,1,0.77765
+RBF tuned,0.0,2,0.90245
+LVQ tuned,0.0,2,0.9014
+MLP tuned,0.0,2,0.9049
+ANFIS,0.0,2,0.90335
+LightGBM,0.0,2,0.90885
+Store-dept lookup,0.0,2,0.8979
+RBF tuned,0.1,2,0.8843
+LVQ tuned,0.1,2,0.8832
+MLP tuned,0.1,2,0.8848
+ANFIS,0.1,2,0.88705
+LightGBM,0.1,2,0.88905
+Store-dept lookup,0.1,2,0.89345
+RBF tuned,0.2,2,0.8637
+LVQ tuned,0.2,2,0.86725
+MLP tuned,0.2,2,0.86055
+ANFIS,0.2,2,0.86725
+LightGBM,0.2,2,0.8607
+Store-dept lookup,0.2,2,0.88095
+RBF tuned,0.3,2,0.8345
+LVQ tuned,0.3,2,0.8355
+MLP tuned,0.3,2,0.82445
+ANFIS,0.3,2,0.83805
+LightGBM,0.3,2,0.80715
+Store-dept lookup,0.3,2,0.85065
+RBF tuned,0.4,2,0.79155
+LVQ tuned,0.4,2,0.78955
+MLP tuned,0.4,2,0.77105
+ANFIS,0.4,2,0.79065
+LightGBM,0.4,2,0.7217
+Store-dept lookup,0.4,2,0.767
